@@ -11,18 +11,39 @@ This repository is a Homebrew tap. A tap is a Git repository that holds extra fo
 
 ## Install
 
+Add the tap once:
+
 ```sh
+brew tap RedKenrok/tap
+```
+
+Then trust and install the programs you want:
+
+```sh
+brew trust --formula RedKenrok/tap/uio
 brew install RedKenrok/tap/uio
+```
+
+```sh
+brew trust --formula RedKenrok/tap/oiu
 brew install RedKenrok/tap/oiu
 ```
 
-Homebrew adds the tap the first time you install from it. To add the tap without installing anything, run `brew tap RedKenrok/tap`.
+Homebrew only loads formulae from a third-party tap after you trust them. `brew trust --formula` trusts only the named formula, not the whole tap.
+
+In a `Brewfile`, `trusted: true` does the same:
+
+```ruby
+tap "RedKenrok/tap"
+brew "RedKenrok/tap/uio", trusted: true
+brew "RedKenrok/tap/oiu", trusted: true
+```
 
 ## Updates
 
-Do not edit the formulae by hand. The release workflow of each project generates its formula and commits it here for every final release:
+Do not edit the formulae by hand. `make publish` in each project generates its formula and commits it here for every final release:
 
 - uio-coding-agent writes `Formula/uio.rb`.
 - oiu-mlx-daemon writes `Formula/oiu.rb`.
 
-Each of these workflows needs the `HOMEBREW_TAP_TOKEN` secret in its own repository. The secret is a token that can write to this repository.
+The maintainer runs this command on a Mac, with a GitHub CLI sign-in that can write to this repository.
