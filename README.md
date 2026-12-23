@@ -6,7 +6,7 @@ This repository is a Homebrew tap. A tap is a Git repository that holds extra fo
 
 | Formula | Project | Description | Platforms |
 | --- | --- | --- | --- |
-| `uio` | [uio-coding-agent](https://github.com/RedKenrok/uio-coding-agent) | A coding agent you use from your shell. | macOS 13 or later, Linux 6.2 or later |
+| `uio` | [uio-coding-agent](https://github.com/RedKenrok/uio-coding-agent) | A coding agent you use from your shell. | macOS 26 or later |
 | `oiu` | [oiu-mlx-daemon](https://github.com/RedKenrok/oiu-mlx-daemon) | A local MLX model server for uio. | macOS 26 or later on Apple silicon |
 
 ## Install
