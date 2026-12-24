@@ -7,6 +7,8 @@ class Uio < Formula
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
+  conflicts_with "redkenrok/tap/uio-rc", because: "both install the `uio` program"
+
   def install
     bin.install "uio"
     man1.install "man/uio.1"
