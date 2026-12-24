@@ -8,6 +8,8 @@ class Oiu < Formula
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
+  conflicts_with "redkenrok/tap/oiu-rc", because: "both install the `oiu` program"
+
   def install
     libexec.install "oiu", "oiud", *Dir["*.bundle"]
     bin.write_exec_script libexec/"oiu"
