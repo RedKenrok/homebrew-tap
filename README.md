@@ -39,11 +39,23 @@ brew "RedKenrok/tap/uio", trusted: true
 brew "RedKenrok/tap/oiu", trusted: true
 ```
 
+## Release candidates
+
+A release candidate is a test version that comes before a release. `uio` and `oiu` never install one. To get them, install `uio-rc` or `oiu-rc` instead:
+
+```sh
+brew uninstall uio
+brew trust --formula RedKenrok/tap/uio-rc
+brew install RedKenrok/tap/uio-rc
+```
+
+The two formulae of a project install the same program, so only one of them can be installed. `brew upgrade` moves an `-rc` formula to the next candidate, or to the final release when that is newer.
+
 ## Updates
 
-Do not edit the formulae by hand. `make publish` in each project generates its formula and commits it here for every final release:
+Do not edit the formulae by hand. `make publish` in each project generates its formulae and commits them here:
 
-- uio-coding-agent writes `Formula/uio.rb`.
-- oiu-mlx-daemon writes `Formula/oiu.rb`.
+- uio-coding-agent writes `Formula/uio.rb` for a final release, and `Formula/uio-rc.rb` for every release.
+- oiu-mlx-daemon writes `Formula/oiu.rb` for a final release, and `Formula/oiu-rc.rb` for every release.
 
 The maintainer runs this command on a Mac, with a GitHub CLI sign-in that can write to this repository.
