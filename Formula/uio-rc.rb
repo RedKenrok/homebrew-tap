@@ -1,8 +1,8 @@
 class UioRc < Formula
   desc "Coding agent CLI with durable shell conversations"
   homepage "https://github.com/RedKenrok/uio-coding-agent"
-  url "https://github.com/RedKenrok/uio-coding-agent/releases/download/v0.1.1-rc.2/uio-0.1.1-rc.2-darwin-arm64.tar.gz"
-  sha256 "7e72a088bc3849bd62f9f56fc3d10561078ff9f99a661cb7ae982a39b46129e4"
+  url "https://github.com/RedKenrok/uio-coding-agent/releases/download/v0.1.1-rc.3/uio-0.1.1-rc.3-darwin-arm64.tar.gz"
+  sha256 "53b1f048f09ab5f3a809c88602e567946a86285556561f5bee2d056133003dd3"
 
   depends_on arch: :arm64
   depends_on macos: :tahoe
