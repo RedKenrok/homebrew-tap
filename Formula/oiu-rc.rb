@@ -1,8 +1,8 @@
 class OiuRc < Formula
   desc "Local MLX model server for Apple silicon Macs"
   homepage "https://github.com/RedKenrok/oiu-mlx-daemon"
-  url "https://github.com/RedKenrok/oiu-mlx-daemon/releases/download/v0.1.0/oiu-0.1.0-darwin-arm64.tar.gz"
-  sha256 "2318586fb2b9da84765fb244944f4f2e171621a93662636accd47db3ceef628d"
+  url "https://github.com/RedKenrok/oiu-mlx-daemon/releases/download/v0.2.0-rc.1/oiu-0.2.0-rc.1-darwin-arm64.tar.gz"
+  sha256 "668f1db6f36f58dae1eb82caaecd795564ec8867cf4061bf7654896574503e9c"
   license "AGPL-3.0-or-later"
 
   depends_on arch: :arm64
@@ -28,8 +28,8 @@ class OiuRc < Formula
   end
 
   test do
-    assert_match "0.1.0", shell_output("#{bin}/oiu --version")
-    assert_match "0.1.0", shell_output("#{libexec}/oiud --version")
+    assert_match "0.2.0-rc.1", shell_output("#{bin}/oiu --version")
+    assert_match "0.2.0-rc.1", shell_output("#{libexec}/oiud --version")
     assert_path_exists libexec/"mlx-swift_Cmlx.bundle"
     shell_output("#{bin}/oiu --help")
   end
